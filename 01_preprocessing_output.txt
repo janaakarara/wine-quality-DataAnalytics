@@ -1,0 +1,55 @@
+﻿======================================================================
+STEP 1: DATA LOADING, INTEGRATION & PREPROCESSING
+======================================================================
+Red wine raw rows:   1599 
+White wine raw rows: 4898 
+Combined raw rows:   6497  | Columns: 13 
+
+Column names:
+ [1] "fixed.acidity"        "volatile.acidity"     "citric.acid"         
+ [4] "residual.sugar"       "chlorides"            "free.sulfur.dioxide" 
+ [7] "total.sulfur.dioxide" "density"              "pH"                  
+[10] "sulphates"            "alcohol"              "quality"             
+[13] "wine_type"           
+
+Missing values per column:
+       fixed.acidity     volatile.acidity          citric.acid 
+                   0                    0                    0 
+      residual.sugar            chlorides  free.sulfur.dioxide 
+                   0                    0                    0 
+total.sulfur.dioxide              density                   pH 
+                   0                    0                    0 
+           sulphates              alcohol              quality 
+                   0                    0                    0 
+           wine_type 
+                   0 
+Total missing values: 0 
+
+Exact duplicate rows found: 1177 
+Rows after removing duplicates: 5320 
+Red unique rows:   1359 
+White unique rows: 3961 
+
+Negative value counts in physicochemical features:
+       fixed.acidity     volatile.acidity          citric.acid 
+                   0                    0                    0 
+      residual.sugar            chlorides  free.sulfur.dioxide 
+                   0                    0                    0 
+total.sulfur.dioxide              density                   pH 
+                   0                    0                    0 
+           sulphates              alcohol 
+                   0                    0 
+Out-of-range pH (<0 or >14): 0 
+
+Outlier counts per feature (1.5 * IQR rule, retained):
+       fixed.acidity     volatile.acidity          citric.acid 
+                 304                  279                  143 
+      residual.sugar            chlorides  free.sulfur.dioxide 
+                 141                  237                   44 
+total.sulfur.dioxide              density                   pH 
+                  10                    3                   49 
+           sulphates              alcohol 
+                 163                    1 
+
+Saved cleaned combined dataset to: winequality_combined.csv
+Final cleaned dimensions: 5320 rows x 16 columns

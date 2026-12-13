@@ -1,0 +1,76 @@
+﻿======================================================================
+STEP 2: EXPLORATORY DATA ANALYSIS (EDA)
+======================================================================
+
+Quality score distribution (Red vs White):
+   
+     Red White
+  3   10    20
+  4   53   153
+  5  577  1175
+  6  535  1788
+  7  167   689
+  8   17   131
+  9    0     5
+
+Quality tier counts and percentages:
+
+   Low Medium   High 
+   236   4075   1009 
+
+   Low Medium   High 
+  4.44  76.60  18.97 
+
+Summary statistics of cleaned dataset:
+ fixed.acidity    volatile.acidity  citric.acid     residual.sugar  
+ Min.   : 3.800   Min.   :0.0800   Min.   :0.0000   Min.   : 0.600  
+ 1st Qu.: 6.400   1st Qu.:0.2300   1st Qu.:0.2400   1st Qu.: 1.800  
+ Median : 7.000   Median :0.3000   Median :0.3100   Median : 2.700  
+ Mean   : 7.215   Mean   :0.3441   Mean   :0.3185   Mean   : 5.048  
+ 3rd Qu.: 7.700   3rd Qu.:0.4100   3rd Qu.:0.4000   3rd Qu.: 7.500  
+ Max.   :15.900   Max.   :1.5800   Max.   :1.6600   Max.   :65.800  
+   chlorides       free.sulfur.dioxide total.sulfur.dioxide    density      
+ Min.   :0.00900   Min.   :  1.00      Min.   :  6.0        Min.   :0.9871  
+ 1st Qu.:0.03800   1st Qu.: 16.00      1st Qu.: 74.0        1st Qu.:0.9922  
+ Median :0.04700   Median : 28.00      Median :116.0        Median :0.9947  
+ Mean   :0.05669   Mean   : 30.04      Mean   :114.1        Mean   :0.9945  
+ 3rd Qu.:0.06600   3rd Qu.: 41.00      3rd Qu.:153.2        3rd Qu.:0.9968  
+ Max.   :0.61100   Max.   :289.00      Max.   :440.0        Max.   :1.0390  
+       pH          sulphates         alcohol         quality      wine_type   
+ Min.   :2.720   Min.   :0.2200   Min.   : 8.00   Min.   :3.000   Red  :1359  
+ 1st Qu.:3.110   1st Qu.:0.4300   1st Qu.: 9.50   1st Qu.:5.000   White:3961  
+ Median :3.210   Median :0.5100   Median :10.40   Median :6.000               
+ Mean   :3.225   Mean   :0.5334   Mean   :10.55   Mean   :5.796               
+ 3rd Qu.:3.330   3rd Qu.:0.6000   3rd Qu.:11.40   3rd Qu.:6.000               
+ Max.   :4.010   Max.   :2.0000   Max.   :14.90   Max.   :9.000               
+ quality_class
+ Low   : 236  
+ Medium:4075  
+ High  :1009  
+              
+              
+              
+
+Correlations with quality (sorted):
+             quality              alcohol          citric.acid 
+              1.0000               0.4694               0.0980 
+ free.sulfur.dioxide            sulphates                   pH 
+              0.0540               0.0419               0.0397 
+total.sulfur.dioxide       residual.sugar        fixed.acidity 
+             -0.0503              -0.0568              -0.0801 
+           chlorides     volatile.acidity              density 
+             -0.2021              -0.2652              -0.3264 
+null device 
+          1 
+null device 
+          1 
+null device 
+          1 
+null device 
+          1 
+null device 
+          1 
+null device 
+          1 
+
+EDA COMPLETED SUCCESSFULLY. 6 plots saved to plots/
